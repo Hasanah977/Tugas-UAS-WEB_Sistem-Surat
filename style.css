@@ -1,0 +1,164 @@
+
+/* LAYOUT */
+body {
+  background-color: #f2f7fb;
+  font-family: 'Inter', sans-serif;
+  color: #0f172a;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 240px;
+  min-height: 100vh;
+  background: linear-gradient(
+    180deg,
+    #001f3f,
+    #003b5c,
+    #008c8c
+  );
+  color: #e5faff;
+  padding: 22px 20px;
+  box-shadow: 4px 0 20px rgba(0, 0, 0, 0.25);
+}
+
+.sidebar-header {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 32px;
+  letter-spacing: 0.4px;
+}
+
+/* SIDEBAR MENU */
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar-menu li {
+  padding: 12px 16px;
+  border-radius: 14px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.sidebar-menu li.active {
+  background: linear-gradient(
+    135deg,
+    rgba(0, 191, 255, 0.35),
+    rgba(0, 140, 140, 0.35)
+  );
+  box-shadow: inset 0 0 0 1px rgba(0, 191, 255, 0.4);
+}
+
+.sidebar-menu li:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.sidebar-menu a {
+  color: #e5faff;
+  text-decoration: none;
+  display: block;
+  font-weight: 500;
+}
+
+/* MAIN CONTENT */
+.main-content {
+  flex: 1;
+  padding: 26px 32px;
+}
+
+/* TOPBAR */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* STAT CARD */
+.stat-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 22px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 12px 30px rgba(0, 31, 63, 0.12);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px rgba(0, 31, 63, 0.18);
+}
+
+.stat-card .icon {
+  font-size: 34px;
+  color: #00bfff;
+}
+
+.stat-card h3 {
+  margin: 0;
+  font-weight: 800;
+  letter-spacing: -0.3px;
+}
+
+.stat-card p {
+  margin: 0;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* STAT CARD HIGHLIGHT */
+.stat-card.highlight {
+  background: linear-gradient(
+    135deg,
+    #003b5c,
+    #00bfff
+  );
+  color: #e5faff;
+}
+
+.stat-card.highlight .icon {
+  color: #e5faff;
+}
+
+.stat-card.highlight p {
+  color: #d9f6ff;
+}
+
+/* BADGE STATUS */
+.badge.bg-success {
+  background-color: #00bfff !important;
+}
+
+.badge.bg-secondary {
+  background-color: #64748b !important;
+}
+
+/* BUTTON */
+.btn-primary {
+  background: linear-gradient(135deg, #008c8c, #00bfff);
+  border: none;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #00bfff, #008c8c);
+}
+
+.btn-warning {
+  background-color: #facc15;
+  border: none;
+}
+
+.btn-danger {
+  background-color: #ef4444;
+  border: none;
+}
+
+/* CARD */
+.card {
+  border-radius: 22px;
+  border: none;
+  box-shadow: 0 10px 30px rgba(0, 31, 63, 0.12);
+}
